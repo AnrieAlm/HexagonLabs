@@ -1,0 +1,199 @@
+hexagon labs is a lab in dublin there are 9 members.
+Hexagon Labs – Company Portfolio
+Motto: Innovation in every angle
+Hexagon Labs develops modern digital products for businesses seeking scalable software systems and intelligent automation. The company focuses on building web applications, enterprise platforms, and AI-powered systems designed for performance, reliability, and long-term scalability. Development combines full-stack engineering, cloud infrastructure, and modern AI technologies to deliver production-ready products.
+
+Hexagon Labs works with startups and growing companies to transform early product ideas into deployable solutions. Projects typically involve system architecture planning, application development, cloud deployment, and integration of automation technologies such as large language models (LLMs) and data-driven decision systems.
+
+Core Technical Capabilities
+1. Enterprise Software Development
+Development of custom enterprise systems designed for performance and scalability. Solutions include distributed backend services, microservices architectures, business process automation platforms, and API-driven ecosystems. The team also supports modernization of legacy systems and integration with external services and data platforms.
+
+2. Web and Application Development
+Hexagon Labs builds modern applications for web and mobile environments. Development focuses on responsive web applications, interactive dashboards, and API-first platforms capable of supporting multi-device ecosystems. Applications are designed with attention to performance, usability, and security.
+
+3. Cloud Infrastructure & DevOps
+Cloud infrastructure is designed to support reliable deployment and scaling of digital services. The team implements cloud architectures on platforms such as AWS, Azure, and Google Cloud, using infrastructure-as-code, automated CI/CD pipelines, and monitoring systems. DevOps processes ensure continuous deployment, system observability, and secure production environments.
+
+4. Product Strategy & UX Design
+Product development begins with structured planning and design. This stage includes product discovery, system architecture planning, feature mapping, and user interface design. Wireframing, prototyping, and usability testing help ensure that applications align with business goals and user needs before full development begins.
+
+5. AI Integration and Intelligent Systems
+Hexagon Labs integrates AI capabilities into applications where automation and intelligent data processing provide value. These systems include LLM-powered assistants, knowledge retrieval systems, and workflow automation tools. AI components are integrated with backend services and data infrastructure to support scalable real-world applications.
+
+Technology Stack
+    • Frontend: React, JavaScript
+    • Backend: Node.js, Java, Python
+    • Databases: Chroma, MongoDB
+    • Cloud and Infrastructure: AWS Cloud, containerized deployment environments, CI/CD pipelines
+    • Architecture and Integration: FastAPI, microservices architectures, distributed backend systems
+
+Development Process
+Hexagon Labs follows a structured development workflow where different specialists contribute at specific stages of the product lifecycle.
+
+1. Product Planning & Design
+Projects begin with concept analysis, product planning, and UX design. During this stage system requirements are defined, architecture is planned, and interface prototypes are created.
+
+2. System Architecture & Infrastructure
+Cloud infrastructure, backend architecture, and database design are established. Deployment pipelines and development environments are configured to support scalable implementation.
+
+3. Application Development
+Frontend and backend teams build application features, APIs, and integrations. Development follows iterative milestones using agile delivery practices.
+
+4. Testing & Quality Assurance
+Quality assurance ensures application reliability through functional testing, bug tracking, and performance validation before deployment.
+
+5. Deployment & DevOps
+Applications are deployed to cloud infrastructure using automated pipelines. Monitoring, logging, and maintenance processes are implemented to ensure stable operation.
+
+6. Post-Launch Support & Scaling
+After deployment, systems are optimized, expanded, and maintained as products grow and evolve.
+
+
+
+
+
+
+Team Members Biography
+
+
+1.
+Name: Vincent Nwoha
+Role: Chief Technology Officer/ Frontend engineer
+Biography
+Vincent Nwoha is a Dublin-based technology leader serving as CTO and Frontend Engineer, bringing over five years of professional experience in software development and infrastructure security. He currently spearheads a pioneering company project that integrates Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), and Ollama to develop an advanced application for deep document analysis. This innovative platform utilizes Agentic AI and Qwen TTS to study complex documents and convert extracted text into high-quality speech, reflecting his expertise in emerging AI technologies. Vincent's leadership is grounded in a deep technical background, including over four years as an IT System Engineer where he mastered Windows Server administration, Microsoft 365 services, and endpoint management through Microsoft Intune.
+
+Vincent holds an MSc in Computing and a Higher Diploma in Computing from Griffith College Dublin, providing him with a sophisticated understanding of both theoretical and applied technology. His diverse technical skill set encompasses expert-level software development in PHP, HTML5, CSS3, and JavaScript, complemented by professional UI/UX design proficiency in Figma and the Adobe Creative Suite. As a certified AWS Cloud Practitioner with an ISCC Cybersecurity Certificate, he is also currently advancing his credentials by pursuing a CompTIA Security+ certification. Throughout his career, Vincent has maintained a proven track record of resolving complex technical issues and implementing cutting-edge solutions to enhance system reliability and overall user experience. His transition into the CTO role marks a commitment to driving innovation through the fusion of infrastructure security and modern frontend engineering. By leveraging tools like SIEM, EDR, and IAM alongside advanced AI frameworks, he ensures that the company’s technological footprint is both robust and forward-thinking.
+
+
+2.
+Name: Fernando Bermudo
+Role: Backend Engineer
+Biography
+Fernando Bermudo is a software engineer based in Dublin, Ireland, currently pursuing a Master’s degree in Computer Science at Griffith College Dublin. His academic and technical work focuses on backend development, full-stack systems, and modern software engineering practices. Bermudo has experience building REST APIs, backend services, and web applications using programming languages such as Java, Python, Kotlin, and JavaScript.
+Through his academic training and practical projects, Bermudo has developed strong skills in designing and implementing scalable software systems. He has worked with technologies such as Spring Boot for backend development and React for building responsive user interfaces. His experience also includes mobile development using Android and Kotlin, where he applied architectural patterns such as MVC and MVVM to create structured and maintainable applications.
+In addition to software development, Bermudo has developed a growing interest in data analysis and machine learning. He has worked with Python libraries such as NumPy and Pandas and has studied key concepts including regression, classification, feature engineering, and model evaluation. These skills allow him to explore how data-driven methods can improve software systems and decision-making processes.
+Bermudo is also familiar with modern development environments and tools, including Git, IntelliJ, Visual Studio Code, and Linux operating systems. His technical background combines software engineering principles with analytical thinking, allowing him to design efficient applications and understand how software operates in real computing environments
+
+
+3.
+Name: Anriel Marie Almeida
+Role: Project Manager and UI/UX Design Lead
+Biography
+Anriel Marie Almeida works as a Project Manager and UI/UX Design Lead in the Hexagon Labs engineering team. She connects stakeholder needs with technical execution, helping the team deliver features efficiently and on schedule. She applies Agile methodologies, managing sprint planning, backlogs, and risk tracking through Jira to ensure transparency across the team.
+In her UI/UX role, Anriel focuses on designing intuitive and visually consistent user experiences. She translates Figma wireframes into responsive interfaces using HTML5, CSS3, and JavaScript. She established the project’s visual identity, including a neon teal and dark theme, a hexagon-based logo system, and responsive typography.The design system is built around a hexagon-based concept, representing the six founding team members and symbolising structure, collaboration, and modular software design. Her work ensures a balance between modern design, usability, and accessibility across devices.
+Recently, Anriel has expanded into AI-focused development. She implemented Qwen3 TTS for local text-to-speech generation and worked with Retrieval-Augmented Generation using ChromaDB vector databases to support knowledge-based responses. These tools enhance system functionality by enabling more accurate and context-aware outputs.
+Collaborating with her team, she contributed to designing an end-to-end pipeline where user queries trigger document retrieval, followed by LLM processing through the Groq Cloud API, and audio output generation. To test audio features, she used Google Colab to run speech-to-text models and connected them via ngrok for real-time interaction testing.She also has experience working with backend technologies including Java, PHP, MySQL, and phpMyAdmin for database management and system integration.
+Anriel also maintains clear documentation and manages version control using Git and GitHub. She plays a key role in aligning design, project management, and development to ensure the final product is functional, user-friendly, and well-structured. She continues to build expertise in UI/UX design, AI integration, and collaborative software development.
+
+
+4.
+Name: Ivan Starovoitov
+Role: Product Manager | Devops engineer
+Biography
+Holds a Higher Diploma in Science in Computing, which provided a strong foundation in practical software development and system design. The program included hands-on projects in UX/UI application development, SQL database design, Java programming, JavaFX desktop applications, and web application development. These projects focused on building user-oriented applications, implementing structured programming principles, and working with relational databases and front-end interfaces.
+Currently pursuing a Master’s Degree in Computer Science, with academic focus on modern software engineering practices and artificial intelligence technologies. The programme includes practical coursework in Agile software development, cloud computing, deep learning, and generative AI systems, providing experience in collaborative development environments, cloud-based architectures, and machine learning model integration within real-world software systems.
+Alongside academic studies, involvement in the development of an AI Knowledge Assistant project includes responsibilities spanning Product Management and DevOps support. The project focuses on building an AI-driven application capable of answering user queries based on uploaded documents through a retrieval-augmented workflow. In this system, user questions trigger semantic search across indexed documents stored in a vector database; relevant information is retrieved and passed to a large language model which generates a contextual response. The final output is delivered to users as both text and audio through integrated text-to-speech functionality.
+Responsibilities within the project include defining product requirements, coordinating development tasks, and supporting system architecture design. Additional involvement includes managing development workflows, monitoring sprint progress, and assisting with integration of machine learning components into the backend infrastructure. Development work includes Python-based backend services, API integration, document preprocessing pipelines, and semantic search implementation using vector databases.
+The project also involves evaluating and testing multiple large language models locally through Ollama, including Qwen2.5, Llama3.2, Gemma2, and DistilBERT, while also exploring cloud-based inference services via Groq. Development workflows are coordinated using GitHub for version control and collaboration and Jira for task tracking, sprint planning, and project management.
+Academic training combined with practical project experience has supported the development of competencies in Python development, data processing, API design, machine learning integration, retrieval-augmented generation pipelines, and agile project coordination.
+5.
+Name: Rakesh Bolle
+Role: Lead Software Engineer
+Biography
+Rakesh Bolle is a results-driven and detail-oriented Lead Software Engineer at Hexagon Labs, he bring a strong track record of delivering high-quality software solutions while leading cross-functional teams in fast-paced environments. With extensive experience in software development and system architecture, I specialize in identifying and resolving complex technical issues, ensuring optimal system performance and reliability.
+In his  current role, He oversee day-to-day engineering operations, guiding projects from concept through deployment. He  play a key role in establishing development standards, improving workflows, and ensuring that best practices are consistently followed across the team. His hands-on approach allows him to actively contribute to coding, debugging, and system optimization, with a particular strength in quickly diagnosing and fixing bugs that impact functionality and user experience.
+Collaboration is central to his work. He work closely with product managers, designers, and fellow engineers to align technical solutions with business objectives. By fostering clear communication and a culture of accountability, He help teams stay focused, productive, and motivated. He is  also committed to mentoring junior developers, supporting their growth and helping build a strong, capable engineering team.
+Throughout his career, He have demonstrated a passion for continuous improvement, staying current with emerging technologies and industry trends. His ability to balance technical expertise with leadership skills enables him to deliver scalable, efficient, and innovative software solutions. At Hexagon Labs, He is dedicated to driving engineering excellence and contributing to the company’s ongoing success through reliability, collaboration, and technical leadership.
+
+6.
+Name: Dharahas Venkat Ganesula
+Role: QA/Test Engineer
+Biography
+I am a meticulous Quality Assurance/Testing Engineer with a focus on ensuring that software-based solutions are not just reliable but also secure and performant. As part of my responsibility, I formulate strategies that include various testing techniques such as manual testing, automated testing, API testing, regression testing, performance testing, and security testing. Within this realm, my day-to-day activities include ensuring that all products meet required standards through collaboration with developers, product owners, and DevOps teams, thereby ensuring that each product is not just fit-for-purpose but also meets enterprise-grade quality standards.
+However, my area of expertise is not just limited to conventional testing techniques but also ensuring that large language models are integrated into contemporary software testing paradigms with a focus on ensuring that testing procedures are not just intelligent but also more efficient. Within this realm, my area of expertise is ensuring that GPT-4, LLaMA, and Qwen models are integrated into software testing procedures, thereby ensuring that not just testing procedures are intelligent but also more efficient.
+Each of the LLM models is selected based on the capabilities they offer. GPT-based models are effective in natural language understanding, which can be used to transform the requirements into test scenarios. LLaMA-based models are effective when developing on-premise solutions because data privacy is of utmost importance. Qwen-based models are effective in developing multilingual and speech-based applications because they can accommodate different user groups.
+By combining the conventional QA techniques with AI-based tools, I can develop smart testing processes that reduce manual efforts, speed up the development life cycle, and identify defects more effectively. My goal is to develop robust user-centric applications by adapting the changing technology landscape and incorporating AI in the QA processes.
+
+
+
+
+
+
+
+
+
+
+Team Skills & Technology Overview
+Skills by Rank
+The table below shows each team member's skills ranked from strongest (Rank 1) to their fifth strongest skill (Rank 5).
+
+Person
+Rank 1
+Rank 2
+Rank 3
+Rank 4
+Rank 5
+Also Familiar With
+Fernando
+Java
+Spring Boot
+TypeScript
+Kotlin & Mobile
+Python
+LLM
+Anriel
+Figma/Wireframes/UI/UX
+HTML/CSS
+SQL
+Java, JavaFX
+GitHub
+LLM
+Ivan-Mark
+Java, JavaFX
+PHP (+ HTML, CSS)
+Databases (MySQL, SQLite)
+Kotlin
+Python
+LLM
+Rakesh
+Python
+GitHub
+Android Studio
+HTML
+CSS
+LLM
+Koech
+PHP
+SQL
+HTML/CSS
+Figma
+Kotlin
+LLM
+Vincent
+Design/UI/UX/Figma
+HTML/CSS/JavaScript/Bootstrap
+AWS Cloud
+SQL
+PHP
+LLM
+Dharahas
+Python
+Java
+SQL
+GitHub
+-
+LLM
+
+Team Strengths Summary
+Strongest Skills (Rank 1): Java (Fernando, Ivan-Mark), Python (Rakesh, Dharahas), Design/UI/UX (Anriel, Vincent), PHP (Koech)
+
+Most Common Skills Across Team:
+    • LLM’s : 7 people
+    • HTML/CSS: 4 people
+    • Java: 3 people
+    • Kotlin: 4 people
+    • SQL: 3 people
+    • PHP: 3 people
+    • Python : 4 people
+

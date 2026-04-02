@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: Pasta
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      - HF_API_TOKEN=${HF_API_TOKEN}
+      - HF_MODEL_ID=${HF_MODEL_ID:-HuggingFaceH4/zephyr-7b-beta}
+      - APP_HOST=0.0.0.0
+      - APP_PORT=7860
+    volumes:
+      - ./backend/data:/app/backend/data:rw
+      - ./backend/outputs:/app/backend/outputs:rw
+      - ./backend/uploads:/app/backend/uploads:rw
+    ports:
+      - "7860:7860"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:7860/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

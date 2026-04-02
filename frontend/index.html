@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HexagonLabs AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <svg viewBox="0 0 40 40" class="logo-icon">
+                    <polygon points="20,2 38,11 38,29 20,38 2,29 2,11" fill="#00ffc8"/>
+                    <polygon points="20,10 30,15 30,25 20,30 10,25 10,15" fill="#1a1a2e"/>
+                    <circle cx="20" cy="20" r="4" fill="#00ffc8"/>
+                </svg>
+                <span>HexagonLabs AI</span>
+            </div>
+            <div class="status-indicator">
+                <span class="status-dot"></span>
+                <span>Online</span>
+            </div>
+        </header>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+            <div id="chat-messages" class="chat-messages">
+                <!-- Welcome message -->
+                <div class="message bot">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-content">
+                        <p>Hello! I'm your HexagonLabs AI assistant. I can answer questions about your documents and speak the answers aloud.</p>
+                        <p>Try asking something like: <em>"What services does HexagonLabs offer?"</em></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Upload Section -->
+            <div class="upload-section">
+                <label class="upload-label" for="file-input">
+                    <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/>
+                    </svg>
+                    <span>Upload Document</span>
+                    <input type="file" id="file-input" accept=".txt,.md,.json" hidden>
+                </label>
+                <div id="upload-status" class="upload-status hidden"></div>
+            </div>
+        </main>
+
+        <!-- Input Area -->
+        <footer class="input-area">
+            <div class="input-wrapper">
+                <input 
+                    type="text" 
+                    id="question-input" 
+                    placeholder="Ask a question about your documents..."
+                    autocomplete="off"
+                >
+                <button id="send-btn" class="send-btn" disabled aria-label="Send">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <line x1="22" y1="2" x2="11" y2="13"/>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                    </svg>
+                </button>
+            </div>
+            <div id="loading" class="loading hidden">
+                <div class="loading-dots">
+                    <span></span><span></span><span></span>
+                </div>
+                <span>Thinking...</span>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Audio Player (hidden) -->
+    <audio id="audio-player" hidden></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+# ============================================
+# HexagonLabs - Docker Ignore File
+# ============================================
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments (never include in Docker)
+venv/
+env/
+ENV/
+.lion/
+lion/
+*.venv/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Environment files (sensitive)
+.env
+.env.*
+!.env.example
+
+# Data and outputs (mounted as volumes, not baked in)
+backend/data/chroma_db/
+backend/outputs/
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Models (downloaded at build time or mounted)
+backend/models/tts/*.onnx
+backend/models/tts/*.json
+!backend/models/tts/.gitkeep
+
+# Documentation (not needed in container)
+docs/
+*.md
+!README.md
+LICENSE
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# Docker files (avoid recursion)
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Frontend development files (if using separate build)
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+frontend/build/
